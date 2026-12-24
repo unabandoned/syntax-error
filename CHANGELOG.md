@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.7](https://github.com/unabandoned/syntax-error/compare/syntax-error-v1.4.6...syntax-error-v1.4.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency acorn to v8.19.2 ([#42](https://github.com/unabandoned/syntax-error/issues/42)) ([a9ec2af](https://github.com/unabandoned/syntax-error/commit/a9ec2af846fd49fe5930150215100d8e7df7f3f0))
+
 ## [1.4.6](https://github.com/unabandoned/syntax-error/compare/syntax-error-v1.4.5...syntax-error-v1.4.6) (2026-10-08)
 
 
