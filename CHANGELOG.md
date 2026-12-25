@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.8](https://github.com/unabandoned/syntax-error/compare/syntax-error-v1.4.7...syntax-error-v1.4.8) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#48](https://github.com/unabandoned/syntax-error/issues/48)) ([9a09e3c](https://github.com/unabandoned/syntax-error/commit/9a09e3c43a267f28eff67a9126a191e4fb91b679))
+
 ## [1.4.7](https://github.com/unabandoned/syntax-error/compare/syntax-error-v1.4.6...syntax-error-v1.4.7) (2026-12-19)
 
 
