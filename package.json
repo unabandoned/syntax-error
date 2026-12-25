@@ -2,7 +2,6 @@
   "name": "@unabandoned/syntax-error",
   "version": "1.4.7",
   "files": [
-    "CHANGELOG.md",
     "index.js"
   ],
   "description": "detect and report syntax errors in source code strings",
